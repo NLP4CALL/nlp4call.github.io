@@ -1,7 +1,7 @@
 ---
 title: Terms and conditions
 permalink: /terms_and_conditions/
-alias: /current/terms_and_conditions/
+redirect_from: /current/terms_and_conditions/
 ---
 
 

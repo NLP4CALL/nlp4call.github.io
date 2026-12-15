@@ -1,7 +1,7 @@
 ---
 title: About
 permalink: /about/
-alias: /current/about/
+redirect_from: /current/about/
 ---
 
 The workshop series on **Natural Language Processing for Computer-Assisted Language Learning** (NLP4CALL) 
@@ -36,6 +36,6 @@ We welcome papers:
 
 **Contact information**
 
-You can find information on the latest issue of the workshop in the [Latest Edition](/current/) menu item.
+You can find information on the latest issue of the workshop in the [This Year's Edition](/current/) menu item.
 
 For any other questions, you can reach us at [nlp4call@gmail.com](mailto:nlp4call@gmail.com?subject=Contact)

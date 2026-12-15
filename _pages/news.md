@@ -1,7 +1,7 @@
 ---
 title: News
 permalink: /news/
-alias: /current/news/
+redirect_from: /current/news/
 ---
 <h1>{{ page.title }}</h1>
 

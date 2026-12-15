@@ -1,6 +1,13 @@
+- year: 2027
+  long_name: 16th NLP4CALL
+  proceedings_url: None
+  co_located: NoDaLiDa workshop
+  place: Copenhagen, Denmark
+  date: May 25
+
 - year: 2026
   long_name: 15th NLP4CALL
-  proceedings_url: None
+  proceedings_url: https://aclanthology.org/volumes/2026.nlp4call-1/
   co_located: Independent workshop
   place: Gothenburg, Sweden and online
   date: November 19-20
