@@ -2,3 +2,31 @@
 ---
 
 @import "jekyll-theme-slate";
+
+/* Keep the menu above the page content. */
+.sidebar {
+  z-index: 100;
+}
+
+/* The fixed 200px menu only fits beside the centred 640px content on wide
+   screens. On narrower screens, show the menu as a bar above the header. */
+@media screen and (max-width: 1080px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sidebar a {
+    float: none;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .sidebar a {
+    flex: 1 1 100%;
+    text-align: center;
+    padding: 10px;
+  }
+}
